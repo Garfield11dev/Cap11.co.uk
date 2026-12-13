@@ -157,7 +157,7 @@
             document.getElementById("NEWSTITLE").innerText = ba.Title
             document.getElementById("NEWSBODY").innerText = ba.Body
             let ab = await fetch("/COMMUNITY")
-            let bb = await a.json()
+            let bb = await ab.json()
             document.getElementById("community").innerText = bb
         }
         setup()
