@@ -149,7 +149,7 @@
             };
             Login()
          };
-        document.addEventListener("load",() => {
+        document.addEventListener("load", async () => {
             let aa = await fetch("/NEWS")
             let ba = await aa.json()
             document.getElementById("NEWSTITLE").innerText = ba.Title
