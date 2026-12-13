@@ -18,7 +18,7 @@ app.get("/Data.json", async (req, res) => {
   res.json(json2)
 });
 
-ap.get("/NEWS", async (req, res) => {
+app.get("/NEWS", async (req, res) => {
   const a = await fetch("https://cap11-data-default-rtdb.europe-west1.firebasedatabase.app/v/news")
   const b = a .json()
   res.json(b)
