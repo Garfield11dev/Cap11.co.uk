@@ -39,7 +39,7 @@
         <details>
             <summary style="font-size: 3em;">✅VOTE❎</summary>
             <div style="height: 10em;" class="box text">
-                <span style="text-decoration: underline;">No current vote 🤷</span><br>
+                <span style="text-decoration: underline;" id="votename">VOTE NAME</span><br>
                 <div gap="3em"> <button style="background-color: rgb(72,219,26);height: 5em;width:100%;border-style: hidden;"onmouseup="fetch('/YES')">Yes</button> <button style="background-color: rgb(220,18,18);height: 5em;width:100%;border-style: hidden;"onmouseup="fetch('/NO')">No</button> </div>
                 <span id="yestxt">Yes:</span>
                 <span id="notxt">No:</span>
@@ -129,9 +129,11 @@
         
         let yv = f.y;
         let nv = f.n;
+        let vn = f.name;
 
         document.getElementById("yestxt").innerText = "Yes: " + yv
         document.getElementById("notxt").innerText = "No: " + nv
+        document.getElementById("votename").innerText = vn
     })()
 
 
@@ -149,7 +151,7 @@
             };
             Login()
          };
-        document.addEventListener("load", async () => {
+        async function setup(){
             let aa = await fetch("/NEWS")
             let ba = await aa.json()
             document.getElementById("NEWSTITLE").innerText = ba.Title
@@ -157,7 +159,8 @@
             let ab = await fetch("/COMMUNITY")
             let bb = await a.json()
             document.getElementById("community").innerText = bb
-        })
+        }
+        setup()
     </script>
 </body>
 
