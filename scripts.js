@@ -99,11 +99,11 @@ async function headerscr(){
             Login()
          }
 
-    let adis = await fetch("/disbaled")
+    let adis = await fetch("/disabled")
     let bdis = await adis.json()
     let paramdata = new URLSearchParams(window.location.search)
     if(bdis == true){
-        if(params.get("bypass")){
+        if(paramdata.get("bypass")){
             
         }else{
             document.body.innerHTML = `we are currently in lockdown or maintenance, thank you for waiting
