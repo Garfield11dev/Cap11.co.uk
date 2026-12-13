@@ -98,7 +98,21 @@ async function headerscr(){
             };
             Login()
          }
-            }
+
+    let adis = await fetch("/disbaled")
+    let bdis = await adis.json()
+    let paramdata = new URLSearchParams(window.location.search)
+    if(bdis == true){
+        if(params.get("bypass")){
+            
+        }else{
+            document.body.innerHTML = `we are currently in lockdown or maintenance, thank you for waiting
+            <img src="cap.png">`
+        }
+    }
+        
+
+}
 
 async function create(link){
         var count = 0
