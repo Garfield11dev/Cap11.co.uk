@@ -106,7 +106,7 @@ async function headerscr(){
         if(paramdata.get("bypass")){
             
         }else{
-            document.body.innerHTML = `we are currently in lockdown or maintenance, thank you for waiting
+            document.body.innerHTML = `<h2>we are currently in lockdown or maintenance, thank you for waiting</h2>
             <img src="cap.png">`
         }
     }
