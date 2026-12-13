@@ -28,7 +28,7 @@ app.get("/COMMUNITY", async (req, res) => {
   const a = await fetch("https://cap11-data-default-rtdb.europe-west1.firebasedatabase.app/v/community.json")
   const b = a.json()
   res.json(b)
-}
+})
 
 app.get("/Trade.json", async (req, res) => {
   const data =  await fetch("https://cap11-data-default-rtdb.europe-west1.firebasedatabase.app/t.json");
