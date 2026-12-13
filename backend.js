@@ -18,6 +18,12 @@ app.get("/Data.json", async (req, res) => {
   res.json(json2)
 });
 
+ap.get("/NEWS", async (req, res) => {
+  const a = await fetch("https://cap11-data-default-rtdb.europe-west1.firebasedatabase.app/v/news")
+  const b = a .json()
+  res.json(b)
+})
+
 app.get("/Trade.json", async (req, res) => {
   const data =  await fetch("https://cap11-data-default-rtdb.europe-west1.firebasedatabase.app/t.json");
   const text = await data.text();     // get raw data
