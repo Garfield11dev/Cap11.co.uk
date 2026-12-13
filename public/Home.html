@@ -150,13 +150,12 @@
             Login()
          };
 
-        setTimeout(() => {
-            async() => {
-                let a = await fetch("/NEWS")
-                let b = a.json()
-                document.getElementById("NEWSTITLE").innerText = b.Title
-                document.getElementById("NEWSBODY").innerText = b.Body
-            }
+        setTimeout(async() => {
+            let a = await fetch("/NEWS")
+            let b = a.json()
+            document.getElementById("NEWSTITLE").innerText = b.Title
+            document.getElementById("NEWSBODY").innerText = b.Body
+        }
         },3000)
     </script>
 </body>
