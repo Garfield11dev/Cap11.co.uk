@@ -22,7 +22,7 @@
         <details open>
         <summary style="font-size: 3em;" >‼️Community Notice‼️</summary>
             <div style="box-shadow:0px 0px 15px rgb(0, 0, 0,0.4);width: 30em;height: 10em;border-radius: 2em;text-align: center;font-family: 'Courier New', Courier, monospace;font-size: 30px;">
-                <p style="text-decoration: underline;">New Chat features, starting podcast and revamped game pages</p>
+                <p style="text-decoration: underline;" id="community"></p>
             </div>
         </details>
 
@@ -149,13 +149,15 @@
             };
             Login()
          };
-
-        setTimeout(async () => {
-            let a = await fetch("/NEWS")
-            let b = await a.json()
-            document.getElementById("NEWSTITLE").innerText = b.Title
-            document.getElementById("NEWSBODY").innerText = b.Body
-        },3000)
+        document.addEventListener("load",() => {
+            let aa = await fetch("/NEWS")
+            let ba = await aa.json()
+            document.getElementById("NEWSTITLE").innerText = ba.Title
+            document.getElementById("NEWSBODY").innerText = ba.Body
+            let ab = await fetch("/COMMUNITY")
+            let bb = await a.json()
+            document.getElementById("community").innerText = bb
+        })
     </script>
 </body>
 
