@@ -46,14 +46,14 @@ function IfClub(clubn,fun) {
 
 
 async function headerscr(){
-    setTimeout(async () => {
+    window.addEventListener("load",(async () => {
     var a = document.getElementById("InterDiv")
     var b = await fetch("/header.html")
     var c = await b.text()
     fetch("/COUNT")
-    a.innerHTML = c},50)
+    a.innerHTML = c}))
     
-    setTimeout(() => {
+     window.addEventListener("load",() => {
         document.getElementById("namebox").innerText = GetInfo("username") ||  "Visitor" ;
         document.getElementById("pfpbox").src = GetInfo("pfp") || "https://th.bing.com/th/id/OIP.hGSCbXlcOjL_9mmzerqAbQHaHa"
         document.getElementById("rank").innerText = "rank:"+ GetInfo("rank") + "("+ GetInfo("rankn") + ")"
@@ -62,9 +62,9 @@ async function headerscr(){
         }else{
             document.getElementById("rank").innerText = "rank:"+ GetInfo("rank") + "("+ GetInfo("rankn") + ")"
         }
-    }, 1000);
+    });
     
-    setTimeout(() => {
+     window.addEventListener("load",() => {
 
             const username = GetInfo("username");
 
@@ -74,9 +74,9 @@ async function headerscr(){
             }
 
             
-        }, 1100)
+        })
 
-        setTimeout(() => {
+         window.addEventListener("load",() => {
             const banstatus = GetInfo("banned")
 
             if(banstatus === true) {
@@ -195,11 +195,11 @@ function ClubScript(x){
         box.classList.remove("blur");
         box.classList.add("unblur");
     }
-setTimeout(() => {
+ window.addEventListener("load",() => {
     IfClub(x, () => {
       const box = document.getElementById("hidebox");
       box.classList.remove("blur");
       box.classList.add("unblur");
     });
-  }, 1000);
+  });
 }
