@@ -160,11 +160,12 @@
             let ab = await fetch("/COMMUNITY")
             let bb = await ab.json()
             document.getElementById("community").innerText = bb
-
-
-            document.getElementById("christ").play()
         }
         setup()
+
+        setTimeout(() => {
+            document.getElementById("christ").play()
+        },10000)
     </script>
 </body>
 
