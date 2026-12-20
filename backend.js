@@ -32,7 +32,7 @@ app.get("/DISABLED", async (req, res) => {
 
 app.get("/COMMUNITY", async (req, res) => {
   const a = await fetch("https://cap11-data-default-rtdb.europe-west1.firebasedatabase.app/v/community.json")
-  const b = a.json()
+  const b = await a.json()
   res.json(b)
 })
 
