@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="icon" href="/favcon.ico">
+  <link rel="stylesheet" href="styles.css">
+  <script src="scripts.js"></script>
+
+  <script>
+    headerscr()
+  </script>
+
+  <style>
+    .unblur {
+      filter: blur(0)
+    }
+    .blur {
+      filter: blur(10px)
+    }
+  </style>
+</head>
+
+<body style="display:flex;align-items:center;justify-content:center;flex-direction:column;">
+
+<div id="InterDiv" style="width:100%"></div>
+
+<span style="font-size:5em;font-family:'Courier New', Courier, monospace;text-decoration:wavy;">
+  Gilla Cartel
+</span>
+
+<div style="display:flex;flex-direction:row;height:10em;border-radius:2em;padding:1.5em;gap:2em;display:flex;flex-direction:row" class="box text1">
+  <div style="display:flex;flex-direction:column;">
+    <span>NAME: Private Gilla Cartel</span>
+    <p>Description: Invite only</p>
+    <button disabled class="joinbutton" onclick="addclub('Cartel')"> JOIN </button>
+  </div>
+
+  <img src="https://tse3.mm.bing.net/th/id/OIP.OF3guyhTOG8hShLlcoPDqwHaHa"
+       style="width:250px;align-self:flex-start;">
+</div>
+
+<div id="hidebox" style="display:flex;flex-direction:row;height:10em;padding:1.5em;gap:2em;align-items:center;justify-content:center;" class="box text1 blur">
+  <span>This is a new club and there is no alerts for today just keep checking the website </span>
+</div>
+
+<script>
+  ClubScript('Cartel')
+</script>
+
+</body>
+</html>
