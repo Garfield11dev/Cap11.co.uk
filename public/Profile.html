@@ -13,11 +13,11 @@
       <div style="height:5em"></div>
       <h1 style="text-decoration:underline" class="text1" id="name">Name:____</h1>
       <div style="height:5em"></div>
-      <h2 style="text-decoration:underline">Bio:</h2>
+      <h2 style="text-decoration:underline" id="bio">Bio:</h2>
       <p>bio</p>
       <details>
           <summary>PUBLIC DATA</summary>
-          <p>[
+          <p id="data">[
   {
     "banned": false,
     "banreason": "x",
@@ -40,7 +40,10 @@
             let c = const params = new URLSearchParams(window.location.search).get("userid")
             b.forEach(z => {
                 if(z.id == c){
-                    
+                    b.password = "*****"
+                    document.getElementId("name").innerText = z.username
+                    document.getElementId("name").innerText = z.bio
+                    document.getElementId("data").innerText = b
                 }
             })
         }
