@@ -191,6 +191,11 @@ app.get("/PFP", async (req, res) => {
   res.send("Done")
 })
 
+app.get("/BIO", async (req, res) => {
+  await overwrite(req.query.user,req.query.data,"bio")
+  res.send("Done")
+})
+
 app.get("/CLUBCHANGE", async (req, res) => {
     var a = await fetch("https://cap11-data-default-rtdb.europe-west1.firebasedatabase.app/d.json")
     var b = await a.json()
