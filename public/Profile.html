@@ -37,7 +37,7 @@
         async function getprofile(){
             let a = await fetch("Data.Json")
             let b = a.json()
-            let c = const params = new URLSearchParams(window.location.search).get("userid")
+            let c = new URLSearchParams(window.location.search).get("userid")
             b.forEach(z => {
                 if(z.id == c){
                     b.password = "*****"
