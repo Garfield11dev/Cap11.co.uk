@@ -155,11 +155,11 @@
         async function setup(){
             let aa = await fetch("/NEWS")
             let ba = await aa.json()
-            document.getElementById("NEWSTITLE").innerText = ba.Title
-            document.getElementById("NEWSBODY").innerText = ba.Body
+            document.getElementById("NEWSTITLE").innerHTML = ba.Title
+            document.getElementById("NEWSBODY").innerHTML = ba.Body
             let ab = await fetch("/COMMUNITY")
             let bb = await ab.json()
-            document.getElementById("community").innerText = bb
+            document.getElementById("community").innerHTML = bb
         }
         setup()
     </script>
