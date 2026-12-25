@@ -18,7 +18,9 @@
     <input type="text" id="pfp" style="width: 15em;height: 3em;font-size: 60px;" placeholder="pfp"/>
     <button id="pfpb" style="width: 37.75em;font-size: 24px;" onmousedown="ChangePfp(document.getElementById('pfp').value)">pfp</button>
     <input type="text" id="password" style="width: 15em;height: 3em;font-size: 60px;" placeholder="password"/>
-    <button id="passwordb" style="width: 37.75em;font-size: 24px;" onmousedown="ChangePassword(document.getElementById('password').value)">password</button>
+    <button id="passwordb" style="width: 37.75em;font-size: 24px;" onmousedown="ChangePassword(document.getElementById('passbioword').value)">password</button>
+    <input type="text" id="bio" style="width: 15em;height: 3em;font-size: 60px;" placeholder="bio"/>
+    <button id="biob" style="width: 37.75em;font-size: 24px;" onmousedown="Changebio(document.getElementById('bio').value)">bio</button>
 
     <script>
 
@@ -67,6 +69,21 @@
             window.location = "/Settings.html"
         }
 
+        function Relogbio() {
+            const readycookie = document.cookie.replace(GetInfo("bio"),document.getElementById("bio").value.split("?")[0]).replace("User=","")
+            console.log(readycookie)
+            document.cookie = "User=" + readycookie + ";max-age=28000;path=/";
+            console.log("CookieRequestReset")
+        }
+
+        async function Changebio(data) {
+            console.log("ligma")
+            await fetch("/BIO?data=" + data.split("?")[0] + "&user=" + GetInfo("id"));
+            Relogpfp();
+            console.log("notcontinuityerror")  
+            window.location = "/Settings.html"
+        }
+
 
     setTimeout(() => {
 
@@ -76,7 +93,7 @@
 
         if(GetInfo("id") == null){
             document.getElementById("username").placeholder = "NOT A USER!";document.getElementById("pfp").placeholder = "NOT A USER!"
-        }else{ document.getElementById("username").placeholder = GetInfo("username");document.getElementById("pfp").placeholder = GetInfo("pfp");document.getElementById("password").placeholder = GetInfo("password")}   
+        }else{ document.getElementById("username").placeholder = GetInfo("username");document.getElementById("pfp").placeholder = GetInfo("pfp");document.getElementById("password").placeholder = GetInfo("password");;document.getElementById("bio").placeholder = GetInfo("bio")}   
     },1000)
     </script>
 </body>
