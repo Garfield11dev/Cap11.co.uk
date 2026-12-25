@@ -36,7 +36,7 @@
     <script>
         async function getprofile(){
             let a = await fetch("Data.Json")
-            let b = a.json()
+            let b = await a.json()
             let c = new URLSearchParams(window.location.search).get("userid")
             b.forEach(z => {
                 if(z.id == c){
