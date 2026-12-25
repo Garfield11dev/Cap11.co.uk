@@ -41,8 +41,9 @@
             b.forEach(z => {
                 if(z.id == c){
                     z.password = "*****"
-                    document.getElementById("name").innerText = z.username
+                    document.getElementById("name").innerText = "Name:" z.username
                     document.getElementById("bio").innerText = z.bio
+                    document.getElementById("img").src = z.pfp
                     document.getElementById("data").innerText = JSON.stringify(z)
                 }
             })
