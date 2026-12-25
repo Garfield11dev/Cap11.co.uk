@@ -40,14 +40,14 @@
             let c = new URLSearchParams(window.location.search).get("userid")
             b.forEach(z => {
                 if(z.id == c){
-                    b.password = "*****"
-                    document.getElementId("name").innerText = z.username
-                    document.getElementId("name").innerText = z.bio
-                    document.getElementId("data").innerText = JSON.Stringify(b)
+                    z.password = "*****"
+                    document.getElementById("name").innerText = z.username
+                    document.getElementById("bio").innerText = z.bio
+                    document.getElementById("data").innerText = JSON.stringify(z)
                 }
             })
         }
-        window.addEventListener("event", function() {
+        window.addEventListener("DOMContentLoaded", function() {
             getprofile()
         })
     </script>
