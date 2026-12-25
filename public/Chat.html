@@ -22,12 +22,12 @@
     <script>
     if(GetInfo("id") == null){window.location = "NC.html" + "?x=" + window.location}
     var zelta = 0
-        async function Update() {
+    async function Update() {
     let response = await fetch("Chat.json");
     let a = await response.json();
 
     a.forEach(b => {
-        if (b.id > zelta) {
+        if (b.id > zelta && b.banned != true) {
             document.getElementById("ContentDiv").innerHTML += `
                 <div class='box text1' style='height:10em;display:flex;flex-direction:column'>
                     <span>Name: ${b.name}</span>
