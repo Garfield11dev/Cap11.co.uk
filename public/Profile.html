@@ -11,7 +11,7 @@
   <div style="display:flex;align-items:center;flex-direction:column">
       <img src="vr_splash.png" style="width:20em;border-radius:100%">
       <div style="height:5em"></div>
-      <h1 style="text-decoration:underline" class="text1">Name:____</h1>
+      <h1 style="text-decoration:underline" class="text1" id="name">Name:____</h1>
       <div style="height:5em"></div>
       <h2 style="text-decoration:underline">Bio:</h2>
       <p>bio</p>
@@ -33,4 +33,16 @@
   },</p>
       </details>
   </div>
+    <script>
+        async function getprofile(){
+            let a = await fetch("Data.Json")
+            let b = a.json()
+            let c = const params = new URLSearchParams(window.location.search).get("userid")
+            b.forEach(z => {
+                if(z.id == c){
+                    
+                }
+            })
+        }
+    </script>
 </body>
