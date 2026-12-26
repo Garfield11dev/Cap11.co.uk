@@ -145,7 +145,7 @@ async function cTrade(){
         var forq = document.getElementById("for").value
         var cinfo = document.getElementById("cinfo").value
         var id = GetInfo("id")
-        await fetch("/LISTTRADE?array=" + encodeURIComponent(JSON.stringify({"name":`${name}`,"platform": `${platform}`,"giving":`${giving}`,"for":`${forq}`,"cinfo":`${cinfo}`,"id":`${id}` })))
+        await fetch("/LISTTRADE?array=" + encodeURIComponent(JSON.stringify({"name":`${name}`,"platform": `${platform}`,"giving":`${giving}`,"for":`${forq}`,"cinfo":`${cinfo}`,"id":`${id}`})))
         window.location = "CreateTrade.html"
       }
 
@@ -161,7 +161,8 @@ async function cChat(){
         var message = document.getElementById("msbox").value
         var rank = GetInfo("rankn")
         var name = GetInfo("username")
-        await fetch("/ADDMESS?array=" + encodeURIComponent(JSON.stringify({"name":`${name}`,"rank":`${rank}`,"message":`${message}`,"id":`${count}`,"banned":false })))
+        await fetch("/ADDMESS?array=" + encodeURIComponent(JSON.stringify({"name":`${name}`,"rank":`${rank}`,"message":`${message}`,"id":`${count}`,"banned":false })))#
+        window.location = "Chat.html"
       }
 
 async function addclub(club){
