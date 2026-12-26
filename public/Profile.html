@@ -9,6 +9,11 @@
 <body style="margin:0px;">
   <div id="InterDiv" style="width:100%"></div>
   <div style="display:flex;align-items:center;flex-direction:column">
+      <div id="searchbox">
+      <input type="text" id="idbox"/>
+      <button onclick="window.location = 'Profile.html?userid=' + Number(document.getElementById('idbox').value)">GO TO USER PROFILE</button>
+      <button onclick="window.location = 'Profile.html?userid=' + GetInfo('id')>GO TO YOUR PROFILE</button>"/>
+      </div>
       <img id="img" src="capjust.png" style="width:20em;border-radius:100%">
       <div style="height:5em"></div>
       <h1 style="text-decoration:underline" class="text1" id="name">Name:____</h1>
@@ -35,9 +40,11 @@
   </div>
     <script>
         async function getprofile(){
+            
             let a = await fetch("Data.Json")
             let b = await a.json()
             let c = new URLSearchParams(window.location.search).get("userid")
+            if(c != null){document.getElementById("idbox").innerHTML = ''}
             b.forEach(z => {
                 if(z.id == c){
                     z.password = "*****"
