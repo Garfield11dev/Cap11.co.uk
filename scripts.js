@@ -161,7 +161,7 @@ async function cChat(){
         var message = document.getElementById("msbox").value
         var rank = GetInfo("rankn")
         var name = GetInfo("username")
-        await fetch("/ADDMESS?array=" + encodeURIComponent(JSON.stringify({"name":`${name}`,"rank":`${rank}`,"message":`${message}`,"id":`${count}` })))
+        await fetch("/ADDMESS?array=" + encodeURIComponent(JSON.stringify({"name":`${name}`,"rank":`${rank}`,"message":`${message}`,"id":`${count}`,"banned":false })))
       }
 
 async function addclub(club){
