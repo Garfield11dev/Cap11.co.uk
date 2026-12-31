@@ -19,7 +19,10 @@
       var a = Date.now()
       var c = 1798761600000
       var d = c - a
-      document.getElementById("clock").innerHTML = String(d)
+      var e = Math.floor(d / 1000)
+      var f = Math.floor(e / 60)
+      var g = e % 60
+      document.getElementById("clock").innerHTML = String(f) + ":" + String(g)
     },500)
   </script>
 </body>
