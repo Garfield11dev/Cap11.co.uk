@@ -15,9 +15,8 @@
     <span id="clock" class="text3">00:00</span>
   </div>
   <script>
-    setTimeout(() => {
-      var a = new Date()
-      var b = a.now()
+    setInterval(() => {
+      var a = Date().now()
       var c = 1798761600000
       var d = c - a
       document.getElementById("clock").innerHTML = String(d)
