@@ -26,6 +26,10 @@
     background-color: white
 }
 
+.bigtext {
+    width: 30em;
+}
+
 .headerlink {
     align-items:center;
     flex:1;
