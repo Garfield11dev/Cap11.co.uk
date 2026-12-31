@@ -1,7 +1,25 @@
 <!DOCTYPE html>
 <head>
-  
+    <link rel="icon" href="/favcon.ico">
+    <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js"></script>
+    <script>
+        headerscr()
+    </script>
 </head>
-<body>
+<body style="justify-content:centre">
   <h1 style="text-decoration:underline">THE CAP11 ARCHIVES</h1>
+  <hr>
+  <div>
+    <span id="clock" class="text3">00:00</span>
+  </div>
+  <script>
+    setTimeout(() => {
+      var a = new Date()
+      var b = a.now()
+      var c = 1798761600000
+      var d = c - a
+      document.getElementById("clock")
+    },500)
+  </script>
 </body>
