@@ -8,6 +8,7 @@
     </script>
 </head>
 <body style="justify-content:centre">
+  <div id="InterDiv" style="width:100%"></div>
   <h1 style="text-decoration:underline">THE CAP11 ARCHIVES</h1>
   <hr>
   <div>
@@ -19,7 +20,7 @@
       var b = a.now()
       var c = 1798761600000
       var d = c - a
-      document.getElementById("clock")
+      document.getElementById("clock").innerHTML = String(d)
     },500)
   </script>
 </body>
