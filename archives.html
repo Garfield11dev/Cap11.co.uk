@@ -8,21 +8,25 @@
     </script>
 </head>
 <body style="justify-content:centre">
+    <!----- COUNTDOWN ----->
   <div id="InterDiv" style="width:100%"></div>
   <h1 style="text-decoration:underline">THE CAP11 ARCHIVES</h1>
   <hr>
   <div>
     <span id="clock" class="text3">00:00</span>
   </div>
+    <!---------->
   <script>
+      //-----COUNTDOWN-----//
     setInterval(() => {
-      var a = Date.now()
-      var c = 1798761600000
-      var d = c - a
-      var e = Math.floor(d / 1000)
-      var f = Math.floor(e / 60)
-      var g = e % 60
+        var a = Date.now()
+        var c = 1798761600000
+        var d = c - a
+        var e = Math.floor(d / 1000)
+        var f = Math.floor(e / 60)
+        var g = e % 60
       document.getElementById("clock").innerHTML = String(f) + ":" + String(g)
     },500)
+      //----------//
   </script>
 </body>
